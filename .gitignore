@@ -47,6 +47,10 @@ Thumbs.db
 .ruff_cache/
 .ipynb_checkpoints/
 
+# Environment & Local Databases
+.env
+*.db
+
 # LaTeX Intermediate Build Artifacts
 *.aux
 *.log
