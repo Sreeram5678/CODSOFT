@@ -1,0 +1,83 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{tcolorbox}
+
+% Configure page headers and footers
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small External Internship Logbook (CodSoft)}
+\lhead{\small RV University | Week 8}
+\rfoot{\small Page \thepage}
+\lfoot{\small AI/ML Track}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Define custom column alignment and wrapping
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\begin{document}
+
+% Manually formatted title block to prevent header overlapping
+\begin{center}
+    \textbf{\Large RV UNIVERSITY}\\
+    \textbf{\large School of Computer Science and Engineering}\\
+    \vspace{0.15in}
+    \textbf{\Large WEEKLY PROGRESS DIARY (LOGBOOK) -- WEEK 8}\\
+    \vspace{0.05in}
+    \textbf{\large External AI/ML Internship at CodSoft (Review 1 Evaluation)}\\
+    \vspace{0.15in}
+    \small
+    \textbf{Student Name:} Sreeram Lagisetty \quad | \quad \textbf{USN:} 1RUA24CSE0219 \quad | \quad \textbf{Duration:} July 06, 2026 -- July 10, 2026
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=blue!5!white,colframe=blue!75!black,title=Internship Compliance Metrics (Week 8)]
+    \textbf{Log Period:} Week 8 \hfill \textbf{Working Days:} 5 Days \\
+    \textbf{Hours Logged this Week:} 16 Hours \hfill \textbf{Topic:} Security Audits, Quality Assurance, and Final Portfolio Compilation
+\end{tcolorbox}
+
+\section*{Week 8: Security Audits, Quality Assurance, and Final Portfolio Compilation}
+\begin{center}
+\begin{tabular}{L{2.8cm} C{1.2cm} L{10.5cm}}
+    \toprule
+    \textbf{Date} & \textbf{Hours} & \textbf{Technical Tasks Performed} \\
+    \midrule
+        Week 8, Day 1 \newline (July 06, 2026) & 3 & Conducted static code analysis and security auditing. Configured Flake8 and Bandit packages to scan the Python codebases for formatting issues and vulnerabilities, fixing identified stylistic bugs. \\
+    \addlinespace
+    Week 8, Day 2 \newline (July 07, 2026) & 3 & Implemented CORS (Cross-Origin Resource Sharing) middleware configurations in FastAPI. Secured API routes to only allow verified domains to query recommendation and game tree states. \\
+    \addlinespace
+    Week 8, Day 3 \newline (July 08, 2026) & 3 & Authored comprehensive API developer documentation. Documented input/output schemas for recommendation, chatbot, and game tree endpoints, and compiled a deployment runbook. \\
+    \addlinespace
+    Week 8, Day 4 \newline (July 09, 2026) & 4 & Prepared presentation slide decks for the final internship review evaluation. Outlined project architectures, mathematical formulations (SVD parameters, Minimax prunings), and performance benchmarks. \\
+    \addlinespace
+    Week 8, Day 5 \newline (July 10, 2026) & 3 & Run final integration tests on the unified repository. Verified that all Pytest packages passed, generated testing coverage reports, cleared build cache files, and finalized the internship deliverables portfolio. \\
+    \bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=gray!5!white,colframe=gray!60!black,title=Weekly Review (Week 8)]
+    \begin{itemize}
+        \item \textbf{Technical Assessment:} Evaluated system security configurations and verified overall regression test suite coverage.
+        \item \textbf{Implementation Status:} Enabled CORS security middleware, resolved styling issues via Black, and generated final project slides.
+    \end{itemize}
+\end{tcolorbox}
+
+\vspace{0.4in}
+\begin{flushright}
+\begin{tabular}{@{}c@{}}
+    \rule{5cm}{0.4pt} \\
+    \textbf{Student Signature} \\
+    Sreeram Lagisetty
+\end{tabular}
+\end{flushright}
+
+\end{document}

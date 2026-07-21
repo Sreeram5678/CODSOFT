@@ -1,0 +1,83 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{tcolorbox}
+
+% Configure page headers and footers
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small External Internship Logbook (CodSoft)}
+\lhead{\small RV University | Week 3}
+\rfoot{\small Page \thepage}
+\lfoot{\small AI/ML Track}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Define custom column alignment and wrapping
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\begin{document}
+
+% Manually formatted title block to prevent header overlapping
+\begin{center}
+    \textbf{\Large RV UNIVERSITY}\\
+    \textbf{\large School of Computer Science and Engineering}\\
+    \vspace{0.15in}
+    \textbf{\Large WEEKLY PROGRESS DIARY (LOGBOOK) -- WEEK 3}\\
+    \vspace{0.05in}
+    \textbf{\large External AI/ML Internship at CodSoft (Review 1 Evaluation)}\\
+    \vspace{0.15in}
+    \small
+    \textbf{Student Name:} Sreeram Lagisetty \quad | \quad \textbf{USN:} 1RUA24CSE0219 \quad | \quad \textbf{Duration:} June 01, 2026 -- June 05, 2026
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=blue!5!white,colframe=blue!75!black,title=Internship Compliance Metrics (Week 3)]
+    \textbf{Log Period:} Week 3 \hfill \textbf{Working Days:} 5 Days \\
+    \textbf{Hours Logged this Week:} 16 Hours \hfill \textbf{Topic:} Movie Recommendation Subsystem Development
+\end{tcolorbox}
+
+\section*{Week 3: Movie Recommendation System Subsystem Development}
+\begin{center}
+\begin{tabular}{L{2.8cm} C{1.2cm} L{10.5cm}}
+    \toprule
+    \textbf{Date} & \textbf{Hours} & \textbf{Technical Tasks Performed} \\
+    \midrule
+        Week 3, Day 1 \newline (June 01, 2026) & 3 & Started the Recommendation System codebase. Programmed the Content-Based Filtering algorithm in recommender.py. Coded the logic to compute user profile vectors from historical movie ratings, centering the rating scores around a 2.5 baseline. \\
+    \addlinespace
+    Week 3, Day 2 \newline (June 02, 2026) & 3 & Developed the Cosine Similarity metric to compare user profile vectors against movie genre multi-hot vectors. Coded the mathematical formula utilizing dot products divided by L2 norms. Verified similarity outputs using sample vector pairs. \\
+    \addlinespace
+    Week 3, Day 3 \newline (June 03, 2026) & 4 & Programmed the Collaborative Filtering engine using FunkSVD matrix factorization. Coded the Stochastic Gradient Descent (SGD) training loop to decompose the user-movie rating matrix into user-latent ($P$) and movie-latent ($Q$) matrices, applying $L_2$ regularization to control overfitting. \\
+    \addlinespace
+    Week 3, Day 4 \newline (June 04, 2026) & 3 & Created the hybrid recommendation blender in recommender.py. Blended SVD scores and Content-Based scores using a weighting coefficient of 0.6. Built FastAPI API endpoints in backend/main.py to serve recommendations to the frontend client. \\
+    \addlinespace
+    Week 3, Day 5 \newline (June 05, 2026) & 3 & Designed the CineMatch Dashboard frontend using HTML, CSS, and vanilla JS. Programmed dynamic movie card rendering and direct user rating submittals that trigger model updates. Configured training testing modules in tests/test\_recommender.py to validate SVD model weights convergence. \\
+    \bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=gray!5!white,colframe=gray!60!black,title=Weekly Review (Week 3)]
+    \begin{itemize}
+        \item \textbf{Technical Assessment:} Scrutinized the FunkSVD rating prediction scaling and rating convergence constraints.
+        \item \textbf{Implementation Status:} Developed min-max normalization logic in recommender.py to scale SVD scores to 0-to-1 bounds.
+    \end{itemize}
+\end{tcolorbox}
+
+\vspace{0.4in}
+\begin{flushright}
+\begin{tabular}{@{}c@{}}
+    \rule{5cm}{0.4pt} \\
+    \textbf{Student Signature} \\
+    Sreeram Lagisetty
+\end{tabular}
+\end{flushright}
+
+\end{document}

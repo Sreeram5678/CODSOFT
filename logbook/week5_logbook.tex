@@ -1,0 +1,83 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{tcolorbox}
+
+% Configure page headers and footers
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small External Internship Logbook (CodSoft)}
+\lhead{\small RV University | Week 5}
+\rfoot{\small Page \thepage}
+\lfoot{\small AI/ML Track}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Define custom column alignment and wrapping
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\begin{document}
+
+% Manually formatted title block to prevent header overlapping
+\begin{center}
+    \textbf{\Large RV UNIVERSITY}\\
+    \textbf{\large School of Computer Science and Engineering}\\
+    \vspace{0.15in}
+    \textbf{\Large WEEKLY PROGRESS DIARY (LOGBOOK) -- WEEK 5}\\
+    \vspace{0.05in}
+    \textbf{\large External AI/ML Internship at CodSoft (Review 1 Evaluation)}\\
+    \vspace{0.15in}
+    \small
+    \textbf{Student Name:} Sreeram Lagisetty \quad | \quad \textbf{USN:} 1RUA24CSE0219 \quad | \quad \textbf{Duration:} June 15, 2026 -- June 19, 2026
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=blue!5!white,colframe=blue!75!black,title=Internship Compliance Metrics (Week 5)]
+    \textbf{Log Period:} Week 5 \hfill \textbf{Working Days:} 5 Days \\
+    \textbf{Hours Logged this Week:} 16 Hours \hfill \textbf{Topic:} Subsystem Integration and Testing
+\end{tcolorbox}
+
+\section*{Week 5: Subsystem Integration, Testing, and Code Profiling}
+\begin{center}
+\begin{tabular}{L{2.8cm} C{1.2cm} L{10.5cm}}
+    \toprule
+    \textbf{Date} & \textbf{Hours} & \textbf{Technical Tasks Performed} \\
+    \midrule
+        Week 5, Day 1 \newline (June 15, 2026) & 3 & Commenced system integration. Combined the Rule-Based Chatbot, CineMatch Movie Recommendation System, and Tic-Tac-Toe AI into a unified monorepo. Consolidated project dependencies into a root requirements.txt and organized static routing. \\
+    \addlinespace
+    Week 5, Day 2 \newline (June 16, 2026) & 3 & Wrote comprehensive integration and end-to-end regression tests using Pytest. Created assertions for chatbot intent classification, SQLite database CRUD operations, SVD recommender training loops, and Minimax solver accuracy. \\
+    \addlinespace
+    Week 5, Day 3 \newline (June 17, 2026) & 3 & Conducted performance profiling across the unified application. Used Python cProfile to measure API response times and verify transposition cache hits. Analyzed SQLite connection pool size and optimized DB query paths. \\
+    \addlinespace
+    Week 5, Day 4 \newline (June 18, 2026) & 4 & Finalized technical documentation and structural project reports. Drafted architectural system flows, outlined mathematical formulations (SVD updates, Minimax equations), and organized test coverage summaries. \\
+    \addlinespace
+    Week 5, Day 5 \newline (June 19, 2026) & 3 & Finalized the repository integration, cleaned up temporary debug logs, and verified the final build. Documented the system architectures, mathematical formulas (such as SGD parameter updates and Minimax recursion bounds), and testing coverage in the project README. \\
+    \bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=gray!5!white,colframe=gray!60!black,title=Weekly Review (Week 5)]
+    \begin{itemize}
+        \item \textbf{Technical Assessment:} Inspected codebase documentation, docstring mathematical derivations, and integration builds.
+        \item \textbf{Implementation Status:} Documented FunkSVD gradient update steps and Tic-Tac-Toe state space proofs in docstrings.
+    \end{itemize}
+\end{tcolorbox}
+
+\vspace{0.4in}
+\begin{flushright}
+\begin{tabular}{@{}c@{}}
+    \rule{5cm}{0.4pt} \\
+    \textbf{Student Signature} \\
+    Sreeram Lagisetty
+\end{tabular}
+\end{flushright}
+
+\end{document}

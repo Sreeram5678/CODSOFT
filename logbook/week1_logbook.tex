@@ -1,0 +1,83 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{tcolorbox}
+
+% Configure page headers and footers
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small External Internship Logbook (CodSoft)}
+\lhead{\small RV University | Week 1}
+\rfoot{\small Page \thepage}
+\lfoot{\small AI/ML Track}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Define custom column alignment and wrapping
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\begin{document}
+
+% Manually formatted title block to prevent header overlapping
+\begin{center}
+    \textbf{\Large RV UNIVERSITY}\\
+    \textbf{\large School of Computer Science and Engineering}\\
+    \vspace{0.15in}
+    \textbf{\Large WEEKLY PROGRESS DIARY (LOGBOOK) -- WEEK 1}\\
+    \vspace{0.05in}
+    \textbf{\large External AI/ML Internship at CodSoft (Review 1 Evaluation)}\\
+    \vspace{0.15in}
+    \small
+    \textbf{Student Name:} Sreeram Lagisetty \quad | \quad \textbf{USN:} 1RUA24CSE0219 \quad | \quad \textbf{Duration:} May 18, 2026 -- May 22, 2026
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=blue!5!white,colframe=blue!75!black,title=Internship Compliance Metrics (Week 1)]
+    \textbf{Log Period:} Week 1 \hfill \textbf{Working Days:} 5 Days \\
+    \textbf{Hours Logged this Week:} 15 Hours \hfill \textbf{Topic:} Requirements Analysis and Environment Setup
+\end{tcolorbox}
+
+\section*{Week 1: Requirements Analysis, Environment Setup, and Subsystem Planning}
+\begin{center}
+\begin{tabular}{L{2.8cm} C{1.2cm} L{10.5cm}}
+    \toprule
+    \textbf{Date} & \textbf{Hours} & \textbf{Technical Tasks Performed} \\
+    \midrule
+        Week 1, Day 1 \newline (May 18, 2026) & 3 & Cloned the workspace repository containing the three git submodules. Analyzed repository architecture, configured git paths, initialized a Python 3.10 virtual environment, and mapped out dependency requirements for the three subsystems. \\
+    \addlinespace
+    Week 1, Day 2 \newline (May 19, 2026) & 3 & Set up local Python development environment. Installed required framework packages including FastAPI, Uvicorn, SQLite3, and Pytest. Structured the directory layout for backend services and static frontends, ensuring modular Separation of Concerns. \\
+    \addlinespace
+    Week 1, Day 3 \newline (May 20, 2026) & 3 & Studied the requirements and mathematical foundations of all three modules. Formulated specifications for regular-expression NLP matching, collaborative filtering via matrix factorization, content-based recommendation via cosine similarity, and minimax game theory. \\
+    \addlinespace
+    Week 1, Day 4 \newline (May 21, 2026) & 3 & Designed the database schema in SQLite for the Movie Recommendation System. Configured tables for movies, users, and ratings. Coded a database adapter in database.py and initialized it with mock movie and user ratings data for early functional testing. \\
+    \addlinespace
+    Week 1, Day 5 \newline (May 22, 2026) & 3 & Analyzed database connection methods and prepared schema diagrams for the recommendation model. Formulated the mathematical integration strategy for aligning content-based user profile vectors with FunkSVD latent factors. \\
+    \bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=gray!5!white,colframe=gray!60!black,title=Weekly Review (Week 1)]
+    \begin{itemize}
+        \item \textbf{Technical Assessment:} Evaluated the database design and validated SQLite relational schema indexing.
+        \item \textbf{Implementation Status:} Verified unique index constraints on user/movie ID columns to optimize query speeds.
+    \end{itemize}
+\end{tcolorbox}
+
+\vspace{0.4in}
+\begin{flushright}
+\begin{tabular}{@{}c@{}}
+    \rule{5cm}{0.4pt} \\
+    \textbf{Student Signature} \\
+    Sreeram Lagisetty
+\end{tabular}
+\end{flushright}
+
+\end{document}

@@ -1,0 +1,83 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{tcolorbox}
+
+% Configure page headers and footers
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small External Internship Logbook (CodSoft)}
+\lhead{\small RV University | Week 7}
+\rfoot{\small Page \thepage}
+\lfoot{\small AI/ML Track}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Define custom column alignment and wrapping
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\begin{document}
+
+% Manually formatted title block to prevent header overlapping
+\begin{center}
+    \textbf{\Large RV UNIVERSITY}\\
+    \textbf{\large School of Computer Science and Engineering}\\
+    \vspace{0.15in}
+    \textbf{\Large WEEKLY PROGRESS DIARY (LOGBOOK) -- WEEK 7}\\
+    \vspace{0.05in}
+    \textbf{\large External AI/ML Internship at CodSoft (Review 1 Evaluation)}\\
+    \vspace{0.15in}
+    \small
+    \textbf{Student Name:} Sreeram Lagisetty \quad | \quad \textbf{USN:} 1RUA24CSE0219 \quad | \quad \textbf{Duration:} June 29, 2026 -- July 03, 2026
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=blue!5!white,colframe=blue!75!black,title=Internship Compliance Metrics (Week 7)]
+    \textbf{Log Period:} Week 7 \hfill \textbf{Working Days:} 5 Days \\
+    \textbf{Hours Logged this Week:} 16 Hours \hfill \textbf{Topic:} Advanced Model Optimization and Fine-Tuning
+\end{tcolorbox}
+
+\section*{Week 7: Advanced Model Optimization and Fine-Tuning}
+\begin{center}
+\begin{tabular}{L{2.8cm} C{1.2cm} L{10.5cm}}
+    \toprule
+    \textbf{Date} & \textbf{Hours} & \textbf{Technical Tasks Performed} \\
+    \midrule
+        Week 7, Day 1 \newline (June 29, 2026) & 3 & Programmed an online Stochastic Gradient Descent (SGD) training scheduler. Coded background retraining triggers in main.py that recalculate FunkSVD matrices once a threshold of 50 new ratings is reached. \\
+    \addlinespace
+    Week 7, Day 2 \newline (June 30, 2026) & 3 & Implemented learning rate decay (learning rate annealing) inside the FunkSVD training class in recommender.py. Programmed exponential learning rate updates to stabilize gradient convergence. \\
+    \addlinespace
+    Week 7, Day 3 \newline (July 01, 2026) & 3 & Developed visualization tools for movie embeddings. Programmed a script using Principal Component Analysis (PCA) to project the 10-dimensional latent factors into a 2D space to verify embedding separation. \\
+    \addlinespace
+    Week 7, Day 4 \newline (July 02, 2026) & 4 & Integrated heuristic enhancements in the Tic-Tac-Toe AI minimax engine. Added center-control and corner-priority evaluations to optimize early-turn move decisions without relying on deep recursive path calculation. \\
+    \addlinespace
+    Week 7, Day 5 \newline (July 03, 2026) & 3 & Coded hyperparameter validation scripts using K-Fold cross-validation. Optimized regularization factors ($\lambda$) and learning rates ($\gamma$) to improve recommendation accuracy and reduce Mean Squared Error (MSE). \\
+    \bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=gray!5!white,colframe=gray!60!black,title=Weekly Review (Week 7)]
+    \begin{itemize}
+        \item \textbf{Technical Assessment:} Evaluated recommendation vector embeddings and Tic-Tac-Toe heuristic response latency.
+        \item \textbf{Implementation Status:} Integrated latent vector PCA projections and optimized SVD hyperparameters via grid search validation.
+    \end{itemize}
+\end{tcolorbox}
+
+\vspace{0.4in}
+\begin{flushright}
+\begin{tabular}{@{}c@{}}
+    \rule{5cm}{0.4pt} \\
+    \textbf{Student Signature} \\
+    Sreeram Lagisetty
+\end{tabular}
+\end{flushright}
+
+\end{document}

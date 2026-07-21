@@ -1,0 +1,83 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{tcolorbox}
+
+% Configure page headers and footers
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small External Internship Logbook (CodSoft)}
+\lhead{\small RV University | Week 2}
+\rfoot{\small Page \thepage}
+\lfoot{\small AI/ML Track}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Define custom column alignment and wrapping
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\begin{document}
+
+% Manually formatted title block to prevent header overlapping
+\begin{center}
+    \textbf{\Large RV UNIVERSITY}\\
+    \textbf{\large School of Computer Science and Engineering}\\
+    \vspace{0.15in}
+    \textbf{\Large WEEKLY PROGRESS DIARY (LOGBOOK) -- WEEK 2}\\
+    \vspace{0.05in}
+    \textbf{\large External AI/ML Internship at CodSoft (Review 1 Evaluation)}\\
+    \vspace{0.15in}
+    \small
+    \textbf{Student Name:} Sreeram Lagisetty \quad | \quad \textbf{USN:} 1RUA24CSE0219 \quad | \quad \textbf{Duration:} May 25, 2026 -- May 29, 2026
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=blue!5!white,colframe=blue!75!black,title=Internship Compliance Metrics (Week 2)]
+    \textbf{Log Period:} Week 2 \hfill \textbf{Working Days:} 5 Days \\
+    \textbf{Hours Logged this Week:} 16 Hours \hfill \textbf{Topic:} Rule-Based Chatbot Subsystem Development
+\end{tcolorbox}
+
+\section*{Week 2: Rule-Based Chatbot Subsystem Development}
+\begin{center}
+\begin{tabular}{L{2.8cm} C{1.2cm} L{10.5cm}}
+    \toprule
+    \textbf{Date} & \textbf{Hours} & \textbf{Technical Tasks Performed} \\
+    \midrule
+        Week 2, Day 1 \newline (May 25, 2026) & 3 & Commenced coding the Rule-Based Chatbot. Created intents.json to catalog conversational intents, regular expression patterns with capture groups, and text response templates. Coded the text normalizer in chatbot.py to sanitize user input by handling case folding, stripping punctuation, and cleaning whitespace. \\
+    \addlinespace
+    Week 2, Day 2 \newline (May 26, 2026) & 4 & Programmed the Intent Classifier and Slot Filler in Python. Wrote logic to dynamically compile regular expressions from intents.json, match input sequences, and extract variables from named capture groups (such as names and locations) to fill context slots. \\
+    \addlinespace
+    Week 2, Day 3 \newline (May 27, 2026) & 3 & Designed and integrated the stateful Session Manager within chatbot.py. Created a context dictionary mapped to distinct user session IDs, allowing the chatbot to maintain conversational state and context-aware responses (such as addressing users by their captured names). \\
+    \addlinespace
+    Week 2, Day 4 \newline (May 28, 2026) & 3 & Developed the web interface for the chatbot using HTML5, vanilla CSS, and JavaScript. Designed a responsive chat widget with glassmorphism styling. Ported the regex classification and slot-filling logic into app.js to run client-side. \\
+    \addlinespace
+    Week 2, Day 5 \newline (May 29, 2026) & 3 & Wrote unit tests in test\_chatbot.py using the unittest module. Verified correct behavior of normalizer functions, pattern classifiers, and session state retention. Added randomized fallback response arrays to intents.json to handle unmatched inputs. \\
+    \bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=gray!5!white,colframe=gray!60!black,title=Weekly Review (Week 2)]
+    \begin{itemize}
+        \item \textbf{Technical Assessment:} Tested regex patterns and checked name capture group slot-filling functions in chatbot.py.
+        \item \textbf{Implementation Status:} Configured randomized fallback response arrays in intents.json to handle unmatched inputs.
+    \end{itemize}
+\end{tcolorbox}
+
+\vspace{0.4in}
+\begin{flushright}
+\begin{tabular}{@{}c@{}}
+    \rule{5cm}{0.4pt} \\
+    \textbf{Student Signature} \\
+    Sreeram Lagisetty
+\end{tabular}
+\end{flushright}
+
+\end{document}

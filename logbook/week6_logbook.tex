@@ -1,0 +1,83 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{tcolorbox}
+
+% Configure page headers and footers
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small External Internship Logbook (CodSoft)}
+\lhead{\small RV University | Week 6}
+\rfoot{\small Page \thepage}
+\lfoot{\small AI/ML Track}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Define custom column alignment and wrapping
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\begin{document}
+
+% Manually formatted title block to prevent header overlapping
+\begin{center}
+    \textbf{\Large RV UNIVERSITY}\\
+    \textbf{\large School of Computer Science and Engineering}\\
+    \vspace{0.15in}
+    \textbf{\Large WEEKLY PROGRESS DIARY (LOGBOOK) -- WEEK 6}\\
+    \vspace{0.05in}
+    \textbf{\large External AI/ML Internship at CodSoft (Review 1 Evaluation)}\\
+    \vspace{0.15in}
+    \small
+    \textbf{Student Name:} Sreeram Lagisetty \quad | \quad \textbf{USN:} 1RUA24CSE0219 \quad | \quad \textbf{Duration:} June 22, 2026 -- June 26, 2026
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=blue!5!white,colframe=blue!75!black,title=Internship Compliance Metrics (Week 6)]
+    \textbf{Log Period:} Week 6 \hfill \textbf{Working Days:} 5 Days \\
+    \textbf{Hours Logged this Week:} 16 Hours \hfill \textbf{Topic:} Deployment Preparation, Dockerization, and API Optimization
+\end{tcolorbox}
+
+\section*{Week 6: Deployment Preparation, Dockerization, and API Optimization}
+\begin{center}
+\begin{tabular}{L{2.8cm} C{1.2cm} L{10.5cm}}
+    \toprule
+    \textbf{Date} & \textbf{Hours} & \textbf{Technical Tasks Performed} \\
+    \midrule
+        Week 6, Day 1 \newline (June 22, 2026) & 3 & Coded a multi-stage Dockerfile for containerizing the FastAPI application. Configured separate base images for building dependencies and running the service to optimize image size. \\
+    \addlinespace
+    Week 6, Day 2 \newline (June 23, 2026) & 3 & Created a docker-compose.yml configuration. Defined network bridges and configured persistent volume mounts for the SQLite database to preserve user ratings across container restarts. \\
+    \addlinespace
+    Week 6, Day 3 \newline (June 24, 2026) & 3 & Optimized SQLite performance under concurrent write operations. Configured SQLite transaction settings in database.py, enabling Write-Ahead Logging (WAL) mode and synchronous-normal parameters. \\
+    \addlinespace
+    Week 6, Day 4 \newline (June 25, 2026) & 4 & Coded response caching logic for the movie recommendation endpoints. Implemented memory-based caching inside FastAPI to return similarity results for repeated requests instantly, avoiding database hits. \\
+    \addlinespace
+    Week 6, Day 5 \newline (June 26, 2026) & 3 & Developed performance benchmarking scripts using Locust. Simulated concurrent API requests to measure response throughput and confirm sub-second recommendations retrieval under heavy loads. \\
+    \bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{0.1in}
+\begin{tcolorbox}[colback=gray!5!white,colframe=gray!60!black,title=Weekly Review (Week 6)]
+    \begin{itemize}
+        \item \textbf{Technical Assessment:} Evaluated containerization layers and SQLite transaction handling under concurrent loads.
+        \item \textbf{Implementation Status:} Enabled Write-Ahead Logging (WAL) on SQLite and successfully containerized all subsystems with volume persistence.
+    \end{itemize}
+\end{tcolorbox}
+
+\vspace{0.4in}
+\begin{flushright}
+\begin{tabular}{@{}c@{}}
+    \rule{5cm}{0.4pt} \\
+    \textbf{Student Signature} \\
+    Sreeram Lagisetty
+\end{tabular}
+\end{flushright}
+
+\end{document}

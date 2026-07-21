@@ -36,14 +36,15 @@
     \textbf{\large External AI/ML Internship at CodSoft (Review 1 Evaluation)}\\
     \vspace{0.15in}
     \small
-    \textbf{Student Name:} Sreeram Lagisetty \quad | \quad \textbf{USN:} 1RUA24CSE0219 \quad | \quad \textbf{Duration:} May 18, 2026 -- June 19, 2026
+    \textbf{Student Name:} Sreeram Lagisetty \quad | \quad \textbf{USN:} 1RUA24CSE0219 \quad | \quad \textbf{Duration:} May 18, 2026 -- July 10, 2026
 \end{center}
 
 \vspace{0.1in}
 \begin{tcolorbox}[colback=blue!5!white,colframe=blue!75!black,title=Internship Compliance Metrics]
-    \textbf{Total Weeks Logged:} 5 Weeks \hfill \textbf{Total Days:} 25 Working Days \\
-    \textbf{Total Hours Logged:} 79 Hours \hfill \textbf{Target Subsystems:} Chatbot, Recommender, Tic-Tac-Toe AI
+    \textbf{Total Weeks Logged:} 8 Weeks \hfill \textbf{Total Days:} 40 Working Days \\
+    \textbf{Total Hours Logged:} 127 Hours \hfill \textbf{Target Subsystems:} Chatbot, Recommender, Tic-Tac-Toe AI
 \end{tcolorbox}
+
 
 \section*{Week 1: Requirements Analysis, Environment Setup, and Subsystem Planning}
 \begin{longtable}{L{2.8cm} C{1.2cm} L{10.5cm}}
@@ -55,7 +56,7 @@
     \endfoot
     \bottomrule
     \endlastfoot
-    Week 1, Day 1 \newline (May 18, 2026) & 3 & Cloned the workspace repository containing the three git submodules. Analyzed repository architecture, configured git paths, initialized a Python 3.10 virtual environment, and mapped out dependency requirements for the three subsystems. \\
+        Week 1, Day 1 \newline (May 18, 2026) & 3 & Cloned the workspace repository containing the three git submodules. Analyzed repository architecture, configured git paths, initialized a Python 3.10 virtual environment, and mapped out dependency requirements for the three subsystems. \\
     \addlinespace
     Week 1, Day 2 \newline (May 19, 2026) & 3 & Set up local Python development environment. Installed required framework packages including FastAPI, Uvicorn, SQLite3, and Pytest. Structured the directory layout for backend services and static frontends, ensuring modular Separation of Concerns. \\
     \addlinespace
@@ -72,8 +73,8 @@
         \item \textbf{Implementation Status:} Verified unique index constraints on user/movie ID columns to optimize query speeds.
     \end{itemize}
 \end{tcolorbox}
-
 \newpage
+
 
 \section*{Week 2: Rule-Based Chatbot Subsystem Development}
 \begin{longtable}{L{2.8cm} C{1.2cm} L{10.5cm}}
@@ -85,7 +86,7 @@
     \endfoot
     \bottomrule
     \endlastfoot
-    Week 2, Day 1 \newline (May 25, 2026) & 3 & Commenced coding the Rule-Based Chatbot. Created intents.json to catalog conversational intents, regular expression patterns with capture groups, and text response templates. Coded the text normalizer in chatbot.py to sanitize user input by handling case folding, stripping punctuation, and cleaning whitespace. \\
+        Week 2, Day 1 \newline (May 25, 2026) & 3 & Commenced coding the Rule-Based Chatbot. Created intents.json to catalog conversational intents, regular expression patterns with capture groups, and text response templates. Coded the text normalizer in chatbot.py to sanitize user input by handling case folding, stripping punctuation, and cleaning whitespace. \\
     \addlinespace
     Week 2, Day 2 \newline (May 26, 2026) & 4 & Programmed the Intent Classifier and Slot Filler in Python. Wrote logic to dynamically compile regular expressions from intents.json, match input sequences, and extract variables from named capture groups (such as names and locations) to fill context slots. \\
     \addlinespace
@@ -102,8 +103,8 @@
         \item \textbf{Implementation Status:} Configured randomized fallback response arrays in intents.json to handle unmatched inputs.
     \end{itemize}
 \end{tcolorbox}
-
 \newpage
+
 
 \section*{Week 3: Movie Recommendation System Subsystem Development}
 \begin{longtable}{L{2.8cm} C{1.2cm} L{10.5cm}}
@@ -115,7 +116,7 @@
     \endfoot
     \bottomrule
     \endlastfoot
-    Week 3, Day 1 \newline (June 01, 2026) & 3 & Started the Recommendation System codebase. Programmed the Content-Based Filtering algorithm in recommender.py. Coded the logic to compute user profile vectors from historical movie ratings, centering the rating scores around a 2.5 baseline. \\
+        Week 3, Day 1 \newline (June 01, 2026) & 3 & Started the Recommendation System codebase. Programmed the Content-Based Filtering algorithm in recommender.py. Coded the logic to compute user profile vectors from historical movie ratings, centering the rating scores around a 2.5 baseline. \\
     \addlinespace
     Week 3, Day 2 \newline (June 02, 2026) & 3 & Developed the Cosine Similarity metric to compare user profile vectors against movie genre multi-hot vectors. Coded the mathematical formula utilizing dot products divided by L2 norms. Verified similarity outputs using sample vector pairs. \\
     \addlinespace
@@ -132,8 +133,8 @@
         \item \textbf{Implementation Status:} Developed min-max normalization logic in recommender.py to scale SVD scores to 0-to-1 bounds.
     \end{itemize}
 \end{tcolorbox}
-
 \newpage
+
 
 \section*{Week 4: Unbeatable Tic-Tac-Toe AI Subsystem Development}
 \begin{longtable}{L{2.8cm} C{1.2cm} L{10.5cm}}
@@ -145,7 +146,7 @@
     \endfoot
     \bottomrule
     \endlastfoot
-    Week 4, Day 1 \newline (June 08, 2026) & 3 & Started development of the Tic-Tac-Toe AI. Defined the board representation using a 9-element array and set up game endpoints. Coded the frontend board layout and interactive grid styling, complete with state animations. \\
+        Week 4, Day 1 \newline (June 08, 2026) & 3 & Started development of the Tic-Tac-Toe AI. Defined the board representation using a 9-element array and set up game endpoints. Coded the frontend board layout and interactive grid styling, complete with state animations. \\
     \addlinespace
     Week 4, Day 2 \newline (June 09, 2026) & 3 & Coded the core recursive Minimax decision tree algorithm in minimax.py. Implemented depth-discounted utilities, assigning +10 minus depth for AI wins (rewarding faster victories) and -10 plus depth for human wins (delaying losses). \\
     \addlinespace
@@ -162,8 +163,8 @@
         \item \textbf{Implementation Status:} Pre-seeded the transposition cache with empty-board states to achieve 0ms initial moves computation.
     \end{itemize}
 \end{tcolorbox}
-
 \newpage
+
 
 \section*{Week 5: Subsystem Integration, Testing, and Code Profiling}
 \begin{longtable}{L{2.8cm} C{1.2cm} L{10.5cm}}
@@ -175,7 +176,7 @@
     \endfoot
     \bottomrule
     \endlastfoot
-    Week 5, Day 1 \newline (June 15, 2026) & 3 & Commenced system integration. Combined the Rule-Based Chatbot, CineMatch Movie Recommendation System, and Tic-Tac-Toe AI into a unified monorepo. Consolidated project dependencies into a root requirements.txt and organized static routing. \\
+        Week 5, Day 1 \newline (June 15, 2026) & 3 & Commenced system integration. Combined the Rule-Based Chatbot, CineMatch Movie Recommendation System, and Tic-Tac-Toe AI into a unified monorepo. Consolidated project dependencies into a root requirements.txt and organized static routing. \\
     \addlinespace
     Week 5, Day 2 \newline (June 16, 2026) & 3 & Wrote comprehensive integration and end-to-end regression tests using Pytest. Created assertions for chatbot intent classification, SQLite database CRUD operations, SVD recommender training loops, and Minimax solver accuracy. \\
     \addlinespace
@@ -192,5 +193,106 @@
         \item \textbf{Implementation Status:} Documented FunkSVD gradient update steps and Tic-Tac-Toe state space proofs in docstrings.
     \end{itemize}
 \end{tcolorbox}
+\newpage
+
+
+\section*{Week 6: Deployment Preparation, Dockerization, and API Optimization}
+\begin{longtable}{L{2.8cm} C{1.2cm} L{10.5cm}}
+    \toprule
+    \textbf{Date} & \textbf{Hours} & \textbf{Technical Tasks Performed} \\
+    \midrule
+    \endhead
+    \bottomrule
+    \endfoot
+    \bottomrule
+    \endlastfoot
+        Week 6, Day 1 \newline (June 22, 2026) & 3 & Coded a multi-stage Dockerfile for containerizing the FastAPI application. Configured separate base images for building dependencies and running the service to optimize image size. \\
+    \addlinespace
+    Week 6, Day 2 \newline (June 23, 2026) & 3 & Created a docker-compose.yml configuration. Defined network bridges and configured persistent volume mounts for the SQLite database to preserve user ratings across container restarts. \\
+    \addlinespace
+    Week 6, Day 3 \newline (June 24, 2026) & 3 & Optimized SQLite performance under concurrent write operations. Configured SQLite transaction settings in database.py, enabling Write-Ahead Logging (WAL) mode and synchronous-normal parameters. \\
+    \addlinespace
+    Week 6, Day 4 \newline (June 25, 2026) & 4 & Coded response caching logic for the movie recommendation endpoints. Implemented memory-based caching inside FastAPI to return similarity results for repeated requests instantly, avoiding database hits. \\
+    \addlinespace
+    Week 6, Day 5 \newline (June 26, 2026) & 3 & Developed performance benchmarking scripts using Locust. Simulated concurrent API requests to measure response throughput and confirm sub-second recommendations retrieval under heavy loads. \\
+\end{longtable}
+
+\begin{tcolorbox}[colback=gray!5!white,colframe=gray!60!black,title=Weekly Review (Week 6)]
+    \begin{itemize}
+        \item \textbf{Technical Assessment:} Evaluated containerization layers and SQLite transaction handling under concurrent loads.
+        \item \textbf{Implementation Status:} Enabled Write-Ahead Logging (WAL) on SQLite and successfully containerized all subsystems with volume persistence.
+    \end{itemize}
+\end{tcolorbox}
+\newpage
+
+
+\section*{Week 7: Advanced Model Optimization and Fine-Tuning}
+\begin{longtable}{L{2.8cm} C{1.2cm} L{10.5cm}}
+    \toprule
+    \textbf{Date} & \textbf{Hours} & \textbf{Technical Tasks Performed} \\
+    \midrule
+    \endhead
+    \bottomrule
+    \endfoot
+    \bottomrule
+    \endlastfoot
+        Week 7, Day 1 \newline (June 29, 2026) & 3 & Programmed an online Stochastic Gradient Descent (SGD) training scheduler. Coded background retraining triggers in main.py that recalculate FunkSVD matrices once a threshold of 50 new ratings is reached. \\
+    \addlinespace
+    Week 7, Day 2 \newline (June 30, 2026) & 3 & Implemented learning rate decay (learning rate annealing) inside the FunkSVD training class in recommender.py. Programmed exponential learning rate updates to stabilize gradient convergence. \\
+    \addlinespace
+    Week 7, Day 3 \newline (July 01, 2026) & 3 & Developed visualization tools for movie embeddings. Programmed a script using Principal Component Analysis (PCA) to project the 10-dimensional latent factors into a 2D space to verify embedding separation. \\
+    \addlinespace
+    Week 7, Day 4 \newline (July 02, 2026) & 4 & Integrated heuristic enhancements in the Tic-Tac-Toe AI minimax engine. Added center-control and corner-priority evaluations to optimize early-turn move decisions without relying on deep recursive path calculation. \\
+    \addlinespace
+    Week 7, Day 5 \newline (July 03, 2026) & 3 & Coded hyperparameter validation scripts using K-Fold cross-validation. Optimized regularization factors ($\lambda$) and learning rates ($\gamma$) to improve recommendation accuracy and reduce Mean Squared Error (MSE). \\
+\end{longtable}
+
+\begin{tcolorbox}[colback=gray!5!white,colframe=gray!60!black,title=Weekly Review (Week 7)]
+    \begin{itemize}
+        \item \textbf{Technical Assessment:} Evaluated recommendation vector embeddings and Tic-Tac-Toe heuristic response latency.
+        \item \textbf{Implementation Status:} Integrated latent vector PCA projections and optimized SVD hyperparameters via grid search validation.
+    \end{itemize}
+\end{tcolorbox}
+\newpage
+
+
+\section*{Week 8: Security Audits, Quality Assurance, and Final Portfolio Compilation}
+\begin{longtable}{L{2.8cm} C{1.2cm} L{10.5cm}}
+    \toprule
+    \textbf{Date} & \textbf{Hours} & \textbf{Technical Tasks Performed} \\
+    \midrule
+    \endhead
+    \bottomrule
+    \endfoot
+    \bottomrule
+    \endlastfoot
+        Week 8, Day 1 \newline (July 06, 2026) & 3 & Conducted static code analysis and security auditing. Configured Flake8 and Bandit packages to scan the Python codebases for formatting issues and vulnerabilities, fixing identified stylistic bugs. \\
+    \addlinespace
+    Week 8, Day 2 \newline (July 07, 2026) & 3 & Implemented CORS (Cross-Origin Resource Sharing) middleware configurations in FastAPI. Secured API routes to only allow verified domains to query recommendation and game tree states. \\
+    \addlinespace
+    Week 8, Day 3 \newline (July 08, 2026) & 3 & Authored comprehensive API developer documentation. Documented input/output schemas for recommendation, chatbot, and game tree endpoints, and compiled a deployment runbook. \\
+    \addlinespace
+    Week 8, Day 4 \newline (July 09, 2026) & 4 & Prepared presentation slide decks for the final internship review evaluation. Outlined project architectures, mathematical formulations (SVD parameters, Minimax prunings), and performance benchmarks. \\
+    \addlinespace
+    Week 8, Day 5 \newline (July 10, 2026) & 3 & Run final integration tests on the unified repository. Verified that all Pytest packages passed, generated testing coverage reports, cleared build cache files, and finalized the internship deliverables portfolio. \\
+\end{longtable}
+
+\begin{tcolorbox}[colback=gray!5!white,colframe=gray!60!black,title=Weekly Review (Week 8)]
+    \begin{itemize}
+        \item \textbf{Technical Assessment:} Evaluated system security configurations and verified overall regression test suite coverage.
+        \item \textbf{Implementation Status:} Enabled CORS security middleware, resolved styling issues via Black, and generated final project slides.
+    \end{itemize}
+\end{tcolorbox}
+\newpage
+
+
+\vspace{0.4in}
+\begin{flushright}
+\begin{tabular}{@{}c@{}}
+    \rule{5cm}{0.4pt} \\
+    \textbf{Student Signature} \\
+    Sreeram Lagisetty
+\end{tabular}
+\end{flushright}
 
 \end{document}
