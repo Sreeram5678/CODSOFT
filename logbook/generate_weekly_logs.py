@@ -35,7 +35,7 @@ latex_template = r"""\documentclass[11pt,a4paper]{article}
     \vspace{0.15in}
     \textbf{\Large WEEKLY PROGRESS DIARY (LOGBOOK) -- WEEK __WEEK_NUM__}\\
     \vspace{0.05in}
-    \textbf{\large External AI/ML Internship at CodSoft (Review 1 Evaluation)}\\
+    \textbf{\large External AI/ML Internship at CodSoft}\\
     \vspace{0.15in}
     \small
     \textbf{Student Name:} Sreeram Lagisetty \quad | \quad \textbf{USN:} 1RUA24CSE0219 \quad | \quad \textbf{Duration:} __WEEK_DATES__
@@ -94,7 +94,7 @@ consolidated_latex_template = r"""\documentclass[11pt,a4paper]{article}
 \pagestyle{fancy}
 \fancyhf{}
 \rhead{\small External Internship Logbook (CodSoft)}
-\lhead{\small RV University | Review 1}
+\lhead{\small RV University}
 \rfoot{\small Page \thepage}
 \lfoot{\small AI/ML Track}
 \renewcommand{\headrulewidth}{0.4pt}
@@ -113,7 +113,7 @@ consolidated_latex_template = r"""\documentclass[11pt,a4paper]{article}
     \vspace{0.15in}
     \textbf{\Large WEEKLY PROGRESS DIARY (LOGBOOK)}\\
     \vspace{0.05in}
-    \textbf{\large External AI/ML Internship at CodSoft (Review 1 Evaluation)}\\
+    \textbf{\large External AI/ML Internship at CodSoft}\\
     \vspace{0.15in}
     \small
     \textbf{Student Name:} Sreeram Lagisetty \quad | \quad \textbf{USN:} 1RUA24CSE0219 \quad | \quad \textbf{Duration:} May 18, 2026 -- July 10, 2026
@@ -562,6 +562,11 @@ weeks_data = [
 ]
 
 def generate_weekly_files():
+    # Set CWD to script directory to prevent polluting parent directory
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    if script_dir:
+        os.chdir(script_dir)
+
     # 1. Generate individual diaries
     for week in weeks_data:
         # Format rows for latex

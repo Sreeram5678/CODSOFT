@@ -26,6 +26,7 @@ MANIFEST
 # Virtual Environments
 venv/
 .venv/
+.venv_report/
 ENV/
 env/
 active_env/
@@ -45,3 +46,15 @@ Thumbs.db
 .mypy_cache/
 .ruff_cache/
 .ipynb_checkpoints/
+
+# LaTeX Intermediate Build Artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+

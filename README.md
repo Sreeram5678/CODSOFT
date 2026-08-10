@@ -4,7 +4,7 @@ Welcome to the **CODSOFT** project portfolio repository. This workspace consolid
 
 ---
 
-## 📂 Repository Structure & Project Map
+##  Repository Structure & Project Map
 
 This workspace uses git submodules to maintain separation of concerns while providing a unified entry point.
 
@@ -13,6 +13,16 @@ CODSOFT/ (Root)
 ├── .gitignore
 ├── .gitmodules
 ├── README.md                      # Comprehensive Root Documentation
+│
+├── reports/                       # Consolidated Final Internship Deliverables
+│   ├── 1RUA24CSE0219_Diary.pdf    # Weekly Progress Logbook Diary
+│   ├── 1RUA24CSE0219_Report.pdf   # Final Internship Project Report
+│   └── PPT SummerInternship.pdf   # Final Internship Presentation
+│
+├── logbook/                       # Weekly Progress Logs & TeX Generators
+│   ├── generate_weekly_logs.py    # Automated Weekly Log & TeX Generator
+│   ├── generate_docx_report.py    # Report Generator
+│   └── week1_logbook.tex / .pdf   # Weekly Progress Logbook Sources & Outputs
 │
 ├── chatbot-with-rule-based-responses/ (Submodule 1)
 │   ├── intents.json               # Regex Patterns, Intents, and Slots Configuration
@@ -50,7 +60,7 @@ CODSOFT/ (Root)
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 To clone this repository along with all its submodules, run:
 
@@ -67,20 +77,20 @@ git submodule update --init --recursive
 
 ---
 
-## ☄️ Project 1: Chatbot with Rule-Based Responses
+##  Project 1: Chatbot with Rule-Based Responses
 
 > [!NOTE]
 > For detailed documentation, system architecture, and configurations, see the [Chatbot Submodule README.md](file:///Users/sreeramlagisetty/Desktop/CODSOFT/chatbot-with-rule-based-responses/README.md).
 
 A modular, stateful, rules-based chatbot engine featuring natural language processing, slot-filling, and session context tracking. The application is mirrored in both Python (for terminal usage) and JavaScript (for client-side browser execution).
 
-### ⚙️ Core Architecture & NLP Flow
+###  Core Architecture & NLP Flow
 1. **Input Normalizer**: Sanitizes user strings by converting to lowercase (case-folding), stripping punctuation, and collapsing multiple spaces.
 2. **Intent Classifier & Slot Filler**: Uses regular expressions with capture groups defined in `intents.json`. If a user mentions their name (e.g., *"my name is Sarah"*), the capture group extracts `Sarah` and updates the context.
 3. **Session Manager**: Manages context dictionary variables mapped to distinct user session IDs, enabling context-aware overrides (e.g., welcoming a user back by name).
 4. **Response Generator**: Pulls a response template from the matching intent configuration, interpolating active slot values, and choosing random alternatives to prevent repetition.
 
-### 💻 Running the Chatbot
+###  Running the Chatbot
 #### Terminal Version (Python)
 Run the interactive Python command-line interface:
 ```bash
@@ -98,14 +108,14 @@ Open your browser and navigate to `http://localhost:8080` to experience the mode
 
 ---
 
-## ❌ Project 2: Unbeatable Tic-Tac-Toe AI
+##  Project 2: Unbeatable Tic-Tac-Toe AI
 
 > [!NOTE]
 > For detailed documentation, mathematical proofs, system architecture, and local deployment instructions, see the [Tic-Tac-Toe AI Submodule README.md](file:///Users/sreeramlagisetty/Desktop/CODSOFT/tic-tac-toe-ai/README.md).
 
 A web-based Tic-Tac-Toe application powered by an unbeatable Minimax agent. Optimizations like Alpha-Beta Pruning and Transposition Table caching allow the backend to respond in sub-millisecond times ($O(1)$ lookup for repeating states).
 
-### 🧠 Game Theory & Mathematical Optimizations
+###  Game Theory & Mathematical Optimizations
 - **The Minimax Decision Search**: Builds the complete game tree where the AI maximizes utility and the Human minimizes it. Terminal utilities are depth-discounted:
   - AI Win: $+10 - d$ (prefers immediate wins)
   - Human Win: $-10 + d$ (postpones losses)
@@ -123,7 +133,7 @@ $$\beta \le \alpha$$
 
 - **Fail-Soft Transposition Caching**: Boards with different permutations that result in identical layouts are stored in a transposition cache. To make these cached values depth-neutral, they are normalized before storing and un-normalized when read.
 
-### 💻 Running the Game
+###  Running the Game
 1. Create a virtual environment and install dependencies:
    ```bash
    cd tic-tac-toe-ai
@@ -137,7 +147,7 @@ $$\beta \le \alpha$$
    ```
 3. Navigate to `http://127.0.0.1:8080/` in your browser. FastAPI automatically serves the frontend at the root index.
 
-#### 🧪 Running Verification and Tests
+####  Running Verification and Tests
 - Run solver unit tests:
   ```bash
   python -m unittest test_minimax.py
@@ -153,14 +163,14 @@ $$\beta \le \alpha$$
 
 ---
 
-## 🎬 Project 3: CineMatch Movie Recommendation System
+##  Project 3: CineMatch Movie Recommendation System
 
 > [!NOTE]
 > For detailed documentation, algorithm explanations, database schema, and REST API specification, see the [CineMatch Submodule README.md](file:///Users/sreeramlagisetty/Desktop/CODSOFT/recommendation-system/README.md).
 
 CineMatch is a movie recommendation engine combining Collaborative Filtering (FunkSVD matrix factorization) and Content-Based Filtering (multi-hot genre vector matching via Cosine Similarity).
 
-### 📊 Algorithmic Design & Mathematics
+###  Algorithmic Design & Mathematics
 1. **Collaborative Filtering (FunkSVD)**: Factors the user-movie rating matrix into lower-rank matrices $P$ (user-latent) and $Q$ (movie-latent). Predicted rating $\hat{R}_{u, i}$ is:
 
 $$\hat{R}_{u, i} = \mu + b_u + b_i + P_u \cdot Q_i^T$$
@@ -185,7 +195,7 @@ $$\text{Score}_{\text{content}}(u, c) = \frac{\vec{U}_u \cdot \vec{I}_c}{\|\vec{
 
 $$\text{Score}_{\text{hybrid}}(u, c) = \alpha \cdot \text{Score}_{\text{SVD\_norm}}(u, c) + (1 - \alpha) \cdot \text{Score}_{\text{content}}(u, c)$$
 
-### 💻 Running CineMatch
+###  Running CineMatch
 1. Create a virtual environment and install dependencies:
    ```bash
    cd recommendation-system
